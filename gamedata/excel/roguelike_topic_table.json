@@ -343984,6 +343984,11 @@
           "displayName": "“负形”",
           "displayDiscription": "祂奔于死的荒原上，照见万灵原本的模样。从此，大地是祂的皮，河流是祂的血管，一切向上生长的是祂的骨。",
           "bpLevelId": "bp_level_140",
+          "itemBundle": {
+            "id": "bg_rogue_6",
+            "count": 1,
+            "type": "HOME_BACKGROUND"
+          },
           "detailAnnounceTime": "2027/1/1 4:00:00"
         },
         {
@@ -394974,7 +394979,7 @@
           },
           "rogue_2_diceEve_44": {
             "dicePointMax": 12,
-            "diceResultClass": "BEST",
+            "diceResultClass": "GREAT",
             "diceGroupId": "rogue_2_dicegroup_21",
             "diceEventId": "rogue_2_diceEve_44",
             "resultDesc": "获得了<@ro2.virtue>启示<{0}></>",
@@ -394998,7 +395003,7 @@
           },
           "rogue_2_diceEve_46": {
             "dicePointMax": 12,
-            "diceResultClass": "GREAT",
+            "diceResultClass": "BEST",
             "diceGroupId": "rogue_2_dicegroup_22",
             "diceEventId": "rogue_2_diceEve_46",
             "resultDesc": "获得了<@ro2.virtue>启示<{0}></>",

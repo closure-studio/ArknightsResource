@@ -1005,6 +1005,32 @@
       "lockedText": null,
       "canPreview": false
     },
+    "act47sre_zone1": {
+      "zoneID": "act47sre_zone1",
+      "zoneIndex": 0,
+      "type": "ACTIVITY",
+      "zoneNameFirst": null,
+      "zoneNameSecond": "天空生活展会",
+      "zoneNameTitleCurrent": null,
+      "zoneNameTitleUnCurrent": null,
+      "zoneNameTitleEx": null,
+      "zoneNameThird": null,
+      "lockedText": null,
+      "canPreview": false
+    },
+    "act47sre_zone2": {
+      "zoneID": "act47sre_zone2",
+      "zoneIndex": 1,
+      "type": "ACTIVITY",
+      "zoneNameFirst": null,
+      "zoneNameSecond": "逃离哥伦比亚",
+      "zoneNameTitleCurrent": null,
+      "zoneNameTitleUnCurrent": null,
+      "zoneNameTitleEx": null,
+      "zoneNameThird": null,
+      "lockedText": null,
+      "canPreview": false
+    },
     "act46sre_zone1": {
       "zoneID": "act46sre_zone1",
       "zoneIndex": 0,
@@ -6538,6 +6564,32 @@
       "zoneNameThird": null,
       "lockedText": null,
       "canPreview": false
+    },
+    "permanent_sidestory_36_zone1": {
+      "zoneID": "permanent_sidestory_36_zone1",
+      "zoneIndex": 0,
+      "type": "SIDESTORY",
+      "zoneNameFirst": null,
+      "zoneNameSecond": "天空生活展会",
+      "zoneNameTitleCurrent": null,
+      "zoneNameTitleUnCurrent": null,
+      "zoneNameTitleEx": null,
+      "zoneNameThird": null,
+      "lockedText": null,
+      "canPreview": false
+    },
+    "permanent_sidestory_36_zone2": {
+      "zoneID": "permanent_sidestory_36_zone2",
+      "zoneIndex": 1,
+      "type": "SIDESTORY",
+      "zoneNameFirst": null,
+      "zoneNameSecond": "逃离哥伦比亚",
+      "zoneNameTitleCurrent": null,
+      "zoneNameTitleUnCurrent": null,
+      "zoneNameTitleEx": null,
+      "zoneNameThird": null,
+      "lockedText": null,
+      "canPreview": false
     }
   },
   "weeklyAdditionInfo": {
@@ -6634,6 +6686,14 @@
     "act56side_zone2": {
       "startTs": 1796803200,
       "endTs": 1797364799
+    },
+    "act47sre_zone1": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    },
+    "act47sre_zone2": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
     },
     "act46sre_zone1": {
       "startTs": 1795291200,
