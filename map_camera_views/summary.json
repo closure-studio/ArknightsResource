@@ -47445,6 +47445,254 @@
       -11.468506
     ]
   },
+  "activities/act56side/level_act56side_ex01": {
+    "_debug": {
+      "camera_offset": [
+        5.0,
+        -3.1,
+        -11.52
+      ],
+      "cameraView": 3,
+      "highlandHeight": 0.5,
+      "layerHeight": 9.0,
+      "theme": "MORPHEUS",
+      "mapObjTreeNames": [
+        "..."
+      ],
+      "camera_focus": [
+        -5.0,
+        -4.0,
+        0.019999999552965164
+      ]
+    },
+    "view_default": [
+      0.0,
+      -7.1,
+      -11.5
+    ],
+    "view_by_side": [
+      1.246954,
+      -7.6,
+      -12.325289
+    ]
+  },
+  "activities/act56side/level_act56side_ex02": {
+    "_debug": {
+      "camera_offset": [
+        5.5,
+        -3.1,
+        -10.65
+      ],
+      "cameraView": 3,
+      "highlandHeight": 0.5,
+      "layerHeight": 9.0,
+      "theme": "MORPHEUS",
+      "mapObjTreeNames": [
+        "..."
+      ],
+      "camera_focus": [
+        -5.5,
+        -3.5,
+        0.019999999552965164
+      ]
+    },
+    "view_default": [
+      0.0,
+      -6.6,
+      -10.63
+    ],
+    "view_by_side": [
+      1.09588,
+      -7.1,
+      -11.468506
+    ]
+  },
+  "activities/act56side/level_act56side_ex03": {
+    "_debug": {
+      "camera_offset": [
+        5.0,
+        -3.1,
+        -10.65
+      ],
+      "cameraView": 3,
+      "highlandHeight": 0.5,
+      "layerHeight": 9.0,
+      "theme": "MORPHEUS",
+      "mapObjTreeNames": [
+        "..."
+      ],
+      "camera_focus": [
+        -5.0,
+        -3.5,
+        0.019999999552965164
+      ]
+    },
+    "view_default": [
+      0.0,
+      -6.6,
+      -10.63
+    ],
+    "view_by_side": [
+      1.09588,
+      -7.1,
+      -11.468506
+    ]
+  },
+  "activities/act56side/level_act56side_ex04": {
+    "_debug": {
+      "camera_offset": [
+        5.0,
+        -3.1,
+        -11.52
+      ],
+      "cameraView": 3,
+      "highlandHeight": 0.5,
+      "layerHeight": 9.0,
+      "theme": "MORPHEUS",
+      "mapObjTreeNames": [
+        "..."
+      ],
+      "camera_focus": [
+        -5.0,
+        -4.0,
+        0.019999999552965164
+      ]
+    },
+    "view_default": [
+      0.0,
+      -7.1,
+      -11.5
+    ],
+    "view_by_side": [
+      1.246954,
+      -7.6,
+      -12.325289
+    ]
+  },
+  "activities/act56side/level_act56side_ex05": {
+    "_debug": {
+      "camera_offset": [
+        6.0,
+        -3.1,
+        -10.65
+      ],
+      "cameraView": 3,
+      "highlandHeight": 0.5,
+      "layerHeight": 9.0,
+      "theme": "MORPHEUS",
+      "mapObjTreeNames": [
+        "..."
+      ],
+      "camera_focus": [
+        -6.0,
+        -3.0,
+        0.019999999552965164
+      ]
+    },
+    "view_default": [
+      0.0,
+      -6.1,
+      -10.63
+    ],
+    "view_by_side": [
+      1.09588,
+      -6.6,
+      -11.468506
+    ]
+  },
+  "activities/act56side/level_act56side_ex06": {
+    "_debug": {
+      "camera_offset": [
+        5.0,
+        -3.1,
+        -10.65
+      ],
+      "cameraView": 3,
+      "highlandHeight": 0.5,
+      "layerHeight": 9.0,
+      "theme": "MORPHEUS",
+      "mapObjTreeNames": [
+        "..."
+      ],
+      "camera_focus": [
+        -5.0,
+        -3.0,
+        0.019999999552965164
+      ]
+    },
+    "view_default": [
+      0.0,
+      -6.1,
+      -10.63
+    ],
+    "view_by_side": [
+      1.09588,
+      -6.6,
+      -11.468506
+    ]
+  },
+  "activities/act56side/level_act56side_ex07": {
+    "_debug": {
+      "camera_offset": [
+        5.0,
+        -3.1,
+        -10.65
+      ],
+      "cameraView": 3,
+      "highlandHeight": 0.5,
+      "layerHeight": 9.0,
+      "theme": "MORPHEUS",
+      "mapObjTreeNames": [
+        "..."
+      ],
+      "camera_focus": [
+        -5.0,
+        -3.5,
+        0.019999999552965164
+      ]
+    },
+    "view_default": [
+      0.0,
+      -6.6,
+      -10.63
+    ],
+    "view_by_side": [
+      1.09588,
+      -7.1,
+      -11.468506
+    ]
+  },
+  "activities/act56side/level_act56side_ex08": {
+    "_debug": {
+      "camera_offset": [
+        5.5,
+        -3.1,
+        -11.52
+      ],
+      "cameraView": 3,
+      "highlandHeight": 0.5,
+      "layerHeight": 9.0,
+      "theme": "MORPHEUS",
+      "mapObjTreeNames": [
+        "..."
+      ],
+      "camera_focus": [
+        -5.5,
+        -4.0,
+        0.019999999552965164
+      ]
+    },
+    "view_default": [
+      0.0,
+      -7.1,
+      -11.5
+    ],
+    "view_by_side": [
+      1.246954,
+      -7.6,
+      -12.325289
+    ]
+  },
   "activities/act56side/level_act56side_tr01": {
     "_debug": {
       "camera_offset": [
